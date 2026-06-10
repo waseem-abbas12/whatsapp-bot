@@ -1,0 +1,15 @@
+{
+  "name": "abbas-consultants-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Free WhatsApp Bot with Dify and Groq",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.5",
+    "axios": "^1.7.2",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.4.5"
+  }
+}
